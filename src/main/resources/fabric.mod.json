@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "phonemod",
+  "version": "1.0.0",
+  "name": "Phone",
+  "description": "Телефон для звонков друзьям на любом сервере (клиентский мод).",
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["kz.phone.PhoneMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.17.0",
+    "minecraft": "1.21.11",
+    "fabric-api": "*"
+  }
+}
